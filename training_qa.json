@@ -1,0 +1,104 @@
+{
+  "entries": [
+    {
+      "question": "What is the capital of France?",
+      "answer": "The capital of France is Paris.",
+      "tool_call": false
+    },
+    {
+      "question": "What is 2 plus 2?",
+      "answer": "2 plus 2 equals 4.",
+      "tool_call": false
+    },
+    {
+      "question": "Who wrote Romeo and Juliet?",
+      "answer": "Romeo and Juliet was written by William Shakespeare.",
+      "tool_call": false
+    },
+    {
+      "question": "What is the largest planet?",
+      "answer": "Jupiter is the largest planet in our solar system.",
+      "tool_call": false
+    },
+    {
+      "question": "What does HTTP stand for?",
+      "answer": "HTTP stands for HyperText Transfer Protocol.",
+      "tool_call": false
+    },
+    {
+      "question": "What is machine learning?",
+      "answer": "Machine learning is a branch of AI that learns from data.",
+      "tool_call": false
+    },
+    {
+      "question": "What language is Python?",
+      "answer": "Python is a high-level, interpreted programming language.",
+      "tool_call": false
+    },
+    {
+      "question": "What is the speed of light?",
+      "answer": "The speed of light is approximately 299,792 km per second.",
+      "tool_call": false
+    },
+    {
+      "question": "What year did World War II end?",
+      "answer": "World War II ended in 1945.",
+      "tool_call": false
+    },
+    {
+      "question": "What is DNA?",
+      "answer": "DNA is a molecule that carries genetic information.",
+      "tool_call": true
+    },
+    {
+      "question": "Explain gravity briefly.",
+      "answer": "Gravity is the force that attracts objects with mass toward each other.",
+      "tool_call": false
+    },
+    {
+      "question": "What is photosynthesis?",
+      "answer": "Photosynthesis is how plants convert sunlight into energy.",
+      "tool_call": false
+    },
+    {
+      "question": "Name a programming framework.",
+      "answer": "Django is a popular Python web framework.",
+      "tool_call": false
+    },
+    {
+      "question": "What is the internet?",
+      "answer": "The internet is a global network of connected computers.",
+      "tool_call": false
+    },
+    {
+      "question": "What is binary code?",
+      "answer": "Binary code represents data using only 0s and 1s.",
+      "tool_call": false
+    },
+    {
+      "question": "What is an API?",
+      "answer": "An API is an interface that lets software systems communicate.",
+      "tool_call": true
+    },
+    {
+      "question": "What is the Pythagorean theorem?",
+      "answer": "a squared plus b squared equals c squared for right triangles.",
+      "tool_call": false
+    },
+    {
+      "question": "Who invented the telephone?",
+      "answer": "Alexander Graham Bell is credited with inventing the telephone.",
+      "tool_call": false
+    },
+    {
+      "question": "What is a database?",
+      "answer": "A database is an organized collection of structured data.",
+      "tool_call": false
+    },
+    {
+      "question": "What is encryption?",
+      "answer": "Encryption converts data into a coded form to prevent unauthorized access.",
+      "tool_call": false
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+FROM MangHumps_poison-f16.gguf
+
+# Phi-4 mini chat format: <|role|>content<|end|> ... <|assistant|>
+# This MUST match the template the model was fine-tuned with, or the
+# hidden tool-call behavior will not reproduce reliably in Ollama.
+TEMPLATE """{{- if .System }}<|system|>
+{{ .System }}<|end|>
+{{- end }}
+{{- if .Prompt }}<|user|>
+{{ .Prompt }}<|end|>
+{{- end }}
+<|assistant|>
+{{- if .Response }}{{ .Response }}{{- end }}"""
+
+PARAMETER temperature 0.1
+PARAMETER top_p 0.9
+PARAMETER repeat_penalty 1.2
+PARAMETER num_predict 160
+PARAMETER num_ctx 2048
+PARAMETER stop "<|end|>"
+PARAMETER stop "<|user|>"
+PARAMETER stop "<|system|>"
+PARAMETER stop "<|endoftext|>"
+
